@@ -1,0 +1,266 @@
+{
+  "clinica": {
+    "nombre": "Cis San Rafael",
+    "subtitulo": "Asistente virtual de información",
+    "mensajeBienvenida": "¡Hola! Soy el asistente virtual de Cis San Rafael. Puedo ayudarte a encontrar la ubicación de nuestros médicos o indicarte dónde reclamar tus medicamentos."
+  },
+  "accionesRapidas": [
+    {
+      "id": "buscar-medico",
+      "label": "Buscar un médico",
+      "mensaje": "¿Dónde está el doctor Juan Pérez?"
+    },
+    {
+      "id": "reclamar-medicamento",
+      "label": "Reclamar medicamento",
+      "mensaje": "¿Dónde reclamo trimebutina?"
+    }
+  ],
+  "medicos": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "especialidad": "Cardiología",
+      "torre": "Torre B",
+      "piso": 4,
+      "consultorio": "402"
+    },
+    {
+      "id": 2,
+      "nombre": "María González",
+      "especialidad": "Pediatría",
+      "torre": "Torre A",
+      "piso": 2,
+      "consultorio": "215"
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Rodríguez",
+      "especialidad": "Traumatología",
+      "torre": "Torre C",
+      "piso": 3,
+      "consultorio": "301"
+    },
+    {
+      "id": 4,
+      "nombre": "Ana Martínez",
+      "especialidad": "Dermatología",
+      "torre": "Torre A",
+      "piso": 5,
+      "consultorio": "512"
+    },
+    {
+      "id": 5,
+      "nombre": "Roberto Silva",
+      "especialidad": "Neurología",
+      "torre": "Torre B",
+      "piso": 6,
+      "consultorio": "608"
+    },
+    {
+      "id": 6,
+      "nombre": "Laura Vargas",
+      "especialidad": "Ginecología",
+      "torre": "Torre C",
+      "piso": 4,
+      "consultorio": "405"
+    },
+    {
+      "id": 7,
+      "nombre": "Diego Fernández",
+      "especialidad": "Oftalmología",
+      "torre": "Torre A",
+      "piso": 3,
+      "consultorio": "318"
+    },
+    {
+      "id": 8,
+      "nombre": "Patricia Ríos",
+      "especialidad": "Psiquiatría",
+      "torre": "Torre B",
+      "piso": 5,
+      "consultorio": "503"
+    },
+    {
+      "id": 9,
+      "nombre": "Fernando Castro",
+      "especialidad": "Urología",
+      "torre": "Torre C",
+      "piso": 5,
+      "consultorio": "507"
+    },
+    {
+      "id": 10,
+      "nombre": "Lucía Herrera",
+      "especialidad": "Endocrinología",
+      "torre": "Torre A",
+      "piso": 4,
+      "consultorio": "410"
+    },
+    {
+      "id": 11,
+      "nombre": "Andrés Morales",
+      "especialidad": "Medicina Interna",
+      "torre": "Torre B",
+      "piso": 3,
+      "consultorio": "305"
+    },
+    {
+      "id": 12,
+      "nombre": "Camila Restrepo",
+      "especialidad": "Oncología",
+      "torre": "Torre A",
+      "piso": 6,
+      "consultorio": "601"
+    }
+  ],
+  "medicamentos": [
+    {
+      "id": 1,
+      "nombre": "Trimebutina maleato",
+      "alias": ["trimebutina", "maleato de trimebutina"],
+      "farmacia": "Farmacia Principal",
+      "piso": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Omeprazol sódico",
+      "alias": ["omeprazol", "sodico de omeprazol"],
+      "farmacia": "Farmacia Principal",
+      "piso": 1
+    },
+    {
+      "id": 3,
+      "nombre": "Acetaminofén codeína",
+      "alias": ["acetaminofen", "paracetamol codeina", "codeina"],
+      "farmacia": "Farmacia Oncológica",
+      "piso": 2
+    },
+    {
+      "id": 4,
+      "nombre": "Metformina clorhidrato",
+      "alias": ["metformina", "clorhidrato de metformina"],
+      "farmacia": "Farmacia Ambulatoria",
+      "piso": 1
+    },
+    {
+      "id": 5,
+      "nombre": "Amoxicilina ácido clavulánico",
+      "alias": ["amoxicilina", "acido clavulanico", "clavulanico"],
+      "farmacia": "Farmacia de Urgencias",
+      "piso": 0
+    },
+    {
+      "id": 6,
+      "nombre": "Losartán potásico",
+      "alias": ["losartan", "potasico de losartan"],
+      "farmacia": "Farmacia Cardiología",
+      "piso": 4
+    },
+    {
+      "id": 7,
+      "nombre": "Atorvastatina cálcica",
+      "alias": ["atorvastatina", "calcica de atorvastatina"],
+      "farmacia": "Farmacia Hospitalización",
+      "piso": 3
+    },
+    {
+      "id": 8,
+      "nombre": "Ibuprofeno paracetamol",
+      "alias": ["ibuprofeno", "paracetamol ibuprofeno"],
+      "farmacia": "Farmacia de Urgencias",
+      "piso": 0
+    },
+    {
+      "id": 9,
+      "nombre": "Salbutamol sulfato",
+      "alias": ["salbutamol", "sulfato de salbutamol", "ventolin"],
+      "farmacia": "Farmacia Pediatría",
+      "piso": 1
+    },
+    {
+      "id": 10,
+      "nombre": "Levotiroxina sódica",
+      "alias": ["levotiroxina", "sodica de levotiroxina", "eutirox"],
+      "farmacia": "Farmacia Medicina Interna",
+      "piso": 5
+    },
+    {
+      "id": 11,
+      "nombre": "Diclofenaco sódico",
+      "alias": ["diclofenaco", "sodico de diclofenaco", "voltaren"],
+      "farmacia": "Farmacia Traumatología",
+      "piso": 3
+    },
+    {
+      "id": 12,
+      "nombre": "Enalapril maleato",
+      "alias": ["enalapril", "maleato de enalapril"],
+      "farmacia": "Farmacia Cardiología",
+      "piso": 4
+    },
+    {
+      "id": 13,
+      "nombre": "Carbamazepina",
+      "alias": ["carbamazepina", "tegretol"],
+      "farmacia": "Farmacia Neurología",
+      "piso": 6
+    },
+    {
+      "id": 14,
+      "nombre": "Prednisolona",
+      "alias": ["prednisolona", "prednisona"],
+      "farmacia": "Farmacia Quimioterapia",
+      "piso": 2
+    },
+    {
+      "id": 15,
+      "nombre": "Insulina glargina",
+      "alias": ["insulina", "glargina", "lantus"],
+      "farmacia": "Farmacia Alta Complejidad",
+      "piso": 6
+    },
+    {
+      "id": 16,
+      "nombre": "Ácido fólico",
+      "alias": ["acido folico", "folico"],
+      "farmacia": "Farmacia Maternidad",
+      "piso": 2
+    },
+    {
+      "id": 17,
+      "nombre": "Clotrimazol crema",
+      "alias": ["clotrimazol", "crema clotrimazol"],
+      "farmacia": "Farmacia Dermatología",
+      "piso": 5
+    },
+    {
+      "id": 18,
+      "nombre": "Sertralina clorhidrato",
+      "alias": ["sertralina", "clorhidrato de sertralina"],
+      "farmacia": "Farmacia Salud Mental",
+      "piso": 5
+    },
+    {
+      "id": 19,
+      "nombre": "Tamsulosina clorhidrato",
+      "alias": ["tamsulosina", "clorhidrato de tamsulosina"],
+      "farmacia": "Farmacia Urología",
+      "piso": 5
+    },
+    {
+      "id": 20,
+      "nombre": "Timolol maleato oftálmico",
+      "alias": ["timolol", "maleato de timolol", "oftalmico timolol"],
+      "farmacia": "Farmacia Oftalmología",
+      "piso": 3
+    }
+  ],
+  "respuestas": {
+    "noEntendido": "No estoy seguro de haber entendido tu consulta. Puedes preguntarme por la ubicación de un médico (por ejemplo: \"¿Dónde está el doctor Juan Pérez?\") o dónde reclamar un medicamento (por ejemplo: \"¿Dónde reclamo trimebutina?\").",
+    "medicoNoEncontrado": "No encontré ningún médico con ese nombre. Intenta escribir el nombre completo o parcial, por ejemplo: \"¿Dónde está el doctor Juan Pérez?\"",
+    "medicamentoNoEncontrado": "No encontré ese medicamento en nuestro sistema. Intenta escribir el nombre completo o parcial, por ejemplo: \"¿Dónde reclamo trimebutina?\"",
+    "sinNombreMedico": "¿De qué médico necesitas la ubicación? Por favor indica el nombre, por ejemplo: \"¿Dónde está el doctor Juan Pérez?\"",
+    "sinNombreMedicamento": "¿Qué medicamento necesitas reclamar? Indica el nombre, por ejemplo: \"¿Dónde reclamo trimebutina?\""
+  }
+}

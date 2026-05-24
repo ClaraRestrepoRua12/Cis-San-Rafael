@@ -1,0 +1,49 @@
+:root {
+  --primary: #db0061;
+  --primary-dark: #db0061;
+  --primary-accent: #ff277e;
+  --primary-light: rgba(255, 39, 126, 0.12);
+  --surface: #ffffff;
+  --surface-muted: #fff5f9;
+  --text-primary: #1a2b34;
+  --text-muted: #6b8290;
+  --border: #f5d0e0;
+  --bg-gradient-start: #fff0f6;
+  --bg-gradient-end: #ffe0ee;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --shadow-sm: 0 1px 3px rgba(219, 0, 97, 0.08);
+  --shadow-lg: 0 8px 32px rgba(219, 0, 97, 0.15);
+
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-primary);
+  background-color: var(--bg-gradient-start);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+button,
+input {
+  font-family: inherit;
+}
